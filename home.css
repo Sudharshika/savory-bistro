@@ -1,0 +1,176 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+/* style for header and its parts */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+    
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: gray;
+}
+
+span {
+    color: brown;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: gray;
+    }
+
+
+
+/* style for home content*/
+main {
+   background-color: rgb(71, 28, 28);
+   padding: 20px 40px;
+   height: 500px;
+   text-align: center;
+   font-size: 24px;
+   
+}
+
+.home {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main h1 {
+    font-size: 54px;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+    
+    }
+
+main p {
+    padding: 15px;
+    color: ghostwhite;
+}  
+
+#home-btn {
+    padding: 20px;
+    border-radius: 40px;
+    background-color: orangered;
+    color: white;
+    width: 180px;
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+}
+
+/* style for Chef's Recommendations section*/
+
+section {
+    height: 750px;
+    padding: 20px 40px;
+    margin-top: 180px;
+}
+
+.food-cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 25px 50px;
+}
+
+.food-card {
+    width: 300px;
+    height: 520px;
+    background-color: burlywood;
+    margin: 20px;
+    border-radius: 35px;
+    font-size: 20px;
+}
+
+.food-card img {
+    width: 300px;
+    height: 300px;
+}
+
+/* style for footer content */
+
+footer {
+    height: 200px;
+    background-color: rgb(71, 28, 28);;
+    margin-top: 750px;
+    color: lightgrey;
+    text-align: center;
+    padding: 30px 60px;
+    font-size: 16px;
+}
+
+footer #hotel-name{
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.social-icons a {
+     color: lightgrey;
+     text-decoration: none;
+     margin: 10px;
+}
+
+footer div, p {
+    padding: 15px;
+}
+
+/* hover effects*/
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem; /* spacing between items */
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  position: relative;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px; /* adjust spacing below text */
+  width: 0;
+  height: 2px;
+  background-color: brown;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a:focus::after {
+  width: 100%;
+}
+
+#home-btn:hover {
+  background-color: lawngreen;
+  font-weight: bolder;
+  color: black;
+}
+
+
+

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savory Bistro | Restaurant Website</title>
+    <link rel="stylesheet" href="contact.css" />
+    <!--google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--for icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <!--header and nav-->
+    <header>
+      <div class="logo"><span>SAVORY</span>BISTRO</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contact-info">
+        <h2>Find Us</h2>
+        <i class="fa-solid fa-map-pin" style="color: rgb(222, 59, 90);"></i>123 Gourmet Lane, 
+                                                                                Culinary District, NY 10012 <br>
+        <i class="fa-solid fa-phone" style="color: rgb(222, 59, 90);"></i>(555) 123-4567 <br>
+        <i class="fa-solid fa-envelope" style="color: rgb(222, 59, 90);"></i>reservations@savorybistro.com
+          
+        <h3>Opening Hours</h3>
+        <div class="schedule">
+          <div class="left-box">
+           <p>MON - THU</p>
+           <p><span>Fri - Sat</span></p>
+           <p>Sun</p>
+          </div>
+        <div class="right-box">
+           <p>5 PM - 10 PM</p>
+           <p><span>5 PM - 12 AM</span></p>
+           <p>4 PM - 9 PM</p>
+          </div>
+        </div>
+
+        </div>
+
+        <form class="contact-form" id="reservationForm">
+          <h2>Make a Reservation</h2>
+          <div class="formcontent">
+
+           <div class="left">
+           <label for="name" name="name" id="name">Name</label>
+            <input type="text" placeholder="John Doe" required>
+          
+           <label for="email" name="email" id="email">Email</label>
+           <input type="email" placeholder="john@example.com" required>
+            </div>
+
+        <div class="right">
+           <label for="date" name="date" id="date">Date</label>
+             <input type="date">
+           
+
+           <label for="guests" name="guests" id="guests">Guests</label>
+             <select name="guests" id="guests" required>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="6">6+ Guests</option>
+             </select>
+           
+        </div>
+
+        <div class="last">
+           <label for="msg" name="requests" id="requests">Special Requests</label>
+             <input type="text" placeholder="Any allergies or celebrations?">
+        </div>
+      
+        <button type="submit" class="btn" onclick="submitForm">Confirm Reservation</button>
+        </div>
+        
+        <!-- hidden success message -->
+        <div id="successMessage" class="success-message">
+        Request received! We will contact you shortly to confirm.
+        </div>
+        
+        </form>
+    </main>
+
+     <!--Footer content-->
+    <footer>
+      <p id="hotel-name">SAVORY<span>BISTRO</span></p>
+      <div class="social-icons">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Youtube</a>
+      </div>
+      <p>&copy; 2024 Savory Bistro. All culinary rights reserved</p>
+    </footer>
+    <!-- Interactive script handling form states -->
+    <script>
+      document.getElementById('reservationForm').addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevents page reload
+        
+        const formContent = document.querySelector('.formcontent');
+        const successBanner = document.getElementById('successMessage');
+        
+        // Hide the form fields smoothly
+        formContent.style.display = 'none';
+        
+        // Show success message banner
+        successBanner.style.display = 'block';
+      });
+    </script>
+  </body>
+</html>

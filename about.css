@@ -1,0 +1,164 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header, footer, h1, #badge p {
+  font-family: 'Playfair Display', serif;
+}
+
+body {
+  /* font-family: 'Open Sans', sans-serif; */
+  scroll-behavior: smooth;
+  font-family: 'Inter', sans-serif;
+}
+
+/* style for header and its parts */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+    
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: gray;
+}
+
+span {
+    color: brown;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: gray;
+    }
+
+/* style for about content */
+.about {
+    display: flex;
+    padding: 80px 160px;
+    height: 700px;
+    gap: 60px;
+    margin-left: 150px;
+    
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 48px;
+}
+
+.about-content{
+    max-width: 500px;      
+}
+
+.about p {
+     font-size: 20px;
+}
+
+.image-container {
+    position: relative;
+}
+
+img {
+    width: 400px;
+    height: 500px;
+    border-radius: 35px;
+    box-shadow: 0 8px 20px rgba(105, 105, 105, 1.0);
+    }
+
+#badge {
+    position: absolute;
+    width: 250px;
+    height: 100px;
+    background-color: rgb(241, 110, 110);
+    margin-top: 500px;
+    left: -15px;
+    bottom: 15px;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+#badge p {
+    position: absolute;
+    left: 25px;
+}
+
+/* style for footer content */
+
+footer {
+    height: 200px;
+    background-color: rgb(71, 28, 28);;
+    margin-top: 50px;
+    color: lightgrey;
+    text-align: center;
+    padding: 30px 60px;
+    font-size: 16px;
+}
+
+footer #hotel-name{
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.social-icons a {
+     color: lightgrey;
+     text-decoration: none;
+     margin: 10px;
+}
+
+footer div, p {
+    padding: 15px;
+}
+
+/* hover effects*/
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem; /* spacing between items */
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  position: relative;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px; /* adjust spacing below text */
+  width: 0;
+  height: 2px;
+  background-color: brown;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a:focus::after {
+  width: 100%;
+}
+
+#home-btn:hover {
+  background-color: lawngreen;
+  font-weight: bolder;
+  color: black;
+}
+

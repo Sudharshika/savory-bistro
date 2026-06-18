@@ -1,0 +1,162 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* font-family: "Playfair Display", serif; */
+}
+
+/* style for header and its parts */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;   
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: gray;
+}
+
+span {
+    color: brown;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: gray;
+    }
+
+/* main content styling */
+h1,p {
+    text-align: center;
+    margin: 5px;
+}
+
+h1 {
+    font-size: 54px;
+    margin-top: 50px;  
+}
+
+p {
+    font-size: 20px;
+    color: #78716C;
+    margin-top: -12px;
+}
+
+h2 {
+    color: rgb(194 65 12);
+    margin-top: 40px;
+}
+
+.appetizers, .entries {
+    margin-left: 500px;
+    font-size: 20px;
+}
+
+tr > td {
+    padding: 15px;
+}
+
+table {
+    align-items: center;
+    
+}
+
+th { 
+    text-transform: uppercase; 
+    font-size: 14px; 
+    color: #78716C; 
+    letter-spacing: 1px; 
+    text-align: left; 
+    border-bottom: 1px solid #ddd; }
+
+tr > th {
+    padding: 25px;
+}
+
+.entries {
+    margin-top: 60px;
+}
+
+#dish, #price {
+    font-weight: bold;
+}
+
+#description {
+    color: #78716C;
+}
+
+/* style for footer content */
+
+footer {
+    height: 200px;
+    background-color: rgb(71, 28, 28);;
+    margin-top: 150px;
+    color: lightgrey;
+    text-align: center;
+    padding: 30px 60px;
+    font-size: 16px;
+}
+
+footer #hotel-name{
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.social-icons a {
+     color: lightgrey;
+     text-decoration: none;
+     margin: 10px;
+}
+
+footer div, p {
+    padding: 15px;
+}
+
+/* hover effects*/
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem; /* spacing between items */
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  position: relative;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px; /* adjust spacing below text */
+  width: 0;
+  height: 2px;
+  background-color: brown;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a:focus::after {
+  width: 100%;
+}
+
+#home-btn:hover {
+  background-color: lawngreen;
+  font-weight: bolder;
+  color: black;
+}
